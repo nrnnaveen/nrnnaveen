@@ -185,25 +185,6 @@ An exploratory project integrating **Generative AI capabilities** to produce int
 
 ---
 
-<!-- EDUCATION -->
-<div align="center">
-<h2>🎓 Education</h2>
-</div>
-
-```
-┌─────────────────────────────────────────────────────────────────────────┐
-│  🏛️  Stella Mary's College of Engineering, Kanyakumari                  │
-│  📚  B.Tech – Artificial Intelligence & Data Science                    │
-│  📅  2025 – 2029                          ⭐ CGPA: 8.5                  │
-├─────────────────────────────────────────────────────────────────────────┤
-│  🏫  GHSS, Vellankovil                                                  │
-│  📋  HSC (Class 12)  – 2025              📊 Score: 80%                  │
-│  📋  SSLC (Class 10) – 2023              📊 Score: 83%                  │
-└─────────────────────────────────────────────────────────────────────────┘
-```
-
----
-
 
 <!-- GITHUB STATS -->
 <div align="center">
