@@ -230,5 +230,5 @@ An exploratory project integrating **Generative AI capabilities** to produce int
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:16213e,50:1a1a2e,100:0d1117&height=120&section=footer&text=Let's%20Build%20Something%20Amazing!&fontSize=24&fontColor=00d4ff&animation=twinkling&fontAlignY=65"/>
 
 <div align="center">
-  <sub>⚡ Made with 💙 by <a href="https://github.com/nrnnaveen">M. Naveen</a> | Aspiring Data Engineer from Tamil Nadu, India 🇮🇳</sub>
+  <sub>⚡ Made by <a href="https://github.com/nrnnaveen">M. Naveen</a> | Aspiring Data Engineer from Tamil Nadu, India 🇮🇳</sub>
 </div>
