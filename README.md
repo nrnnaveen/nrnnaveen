@@ -76,7 +76,7 @@ print(me.mission())
 
 ---
 
-<!-- TECH STACK -->
+<!-- TECH STACKs -->
 <div align="center">
 <h2>🛠️ Tech Stack & Skills</h2>
 </div>
