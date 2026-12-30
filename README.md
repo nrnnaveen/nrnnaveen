@@ -1,232 +1,244 @@
 <div align="center">
 
-<!-- ANIMATED BANNER -->
-<div align="center">
-  <img src="Naveen.png" alt="M. Naveen" width="200" style="border-radius: 15px; border: 2px solid #30363d; box-shadow: 0px 5px 15px rgba(0,0,0,0.3);">
-</div>
+<img src="./Naveen.png" width="145" alt="M. Naveen" />
 
+# M. Naveen
 
-<!-- TYPING SVG -->
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=28&pause=1000&color=00D4FF&center=true&vCenter=true&width=700&lines=Hello+World!+I'm+Naveen+%F0%9F%91%8B;Aspiring+Data+Engineer;AI+%26+Data+Science+Explorer;Building+Scalable+Data+Systems;Python+%7C+SQL+%7C+PostgreSQL+%7C+IoT" alt="Typing SVG" /></a>
+**Aspiring Data Engineer · Full-Stack Developer**
+
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=17&duration=3200&pause=1200&color=58A6FF&center=true&vCenter=true&width=540&height=40&lines=I+build+things+that+make+life+easier.;Exploring+the+systems+behind+data.;From+SQL+queries+to+full-stack+applications.;Usually+building+something+on+Linux." alt="Naveen's introduction" />
 
 <br/>
 
-<!-- PROFILE VIEWS & FOLLOWERS -->
-<img src="https://komarev.com/ghpvc/?username=nrnnaveen&label=Profile+Views&color=00d4ff&style=for-the-badge" alt="Profile Views"/>
-&nbsp;
+<a href="https://naveen.floztech.in"><img src="https://img.shields.io/badge/Portfolio-161B22?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://naveenm.floztech.in"><img src="https://img.shields.io/badge/3D_Portfolio-161B22?style=for-the-badge&logo=threedotjs&logoColor=white" alt="3D Portfolio" /></a>
+<a href="https://www.linkedin.com/in/naveen-m"><img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=58A6FF" alt="LinkedIn" /></a>
+<a href="mailto:naveen.ai25@stellamaryscoe.edu.in"><img src="https://img.shields.io/badge/Email-161B22?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+
+<br/><br/>
+
+<sub>Erode, Tamil Nadu, India &nbsp; · &nbsp; B.Tech AI & Data Science &nbsp; · &nbsp; Class of 2029</sub>
 
 </div>
 
----
+<br/>
 
-<!-- ABOUT ME -->
-<div align="center">
-<h2>
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"/>
-  &nbsp;About Me
-  &nbsp;<img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"/>
-</h2>
-</div>
+## A little about me
 
-```python
-class Naveen:
-    def __init__(self):
-        self.name         = "M. Naveen"
-        self.role         = "Aspiring Data Engineer"
-        self.college      = "Stella Mary's College of Engineering, Kanyakumari"
-        self.degree       = "B.Tech – Artificial Intelligence & Data Science"
-        self.batch        = "2025 – 2029"
-        self.cgpa         = 8.5
-        self.location     = "Erode, Tamil Nadu, India "
-        self.languages    = ["Tamil ", "English ", "Telugu "]
-        self.hobbies      = ["Explore New Tech 💡", "Coding Small Projects 🖥️", "Cooking 🍳"]
+Hey, I'm Naveen, a second-year engineering student at **Stella Mary's College of Engineering, Kanyakumari**.
 
-    def mission(self):
-        return (
-            "Building scalable data systems & delivering impactful "
-            "data-driven solutions to a reputed IT organization."
-        )
+I got into programming because I enjoyed figuring out how things worked. Somewhere along the way, that turned into building tools for myself, my college community and people who needed them.
 
-    def currently(self):
-        return {
-            "learning"  : ["Advanced SQL", "Data Pipeline Design", "Power BI", "IoT Systems"],
-            "building"  : ["Guardian AI", "SQL Mobile Playground", "AI Voice Model"],
-            "open_to"   : ["Internships", "Collaborations", "Open Source"],
-        }
+I'm particularly interested in what happens behind an application — how data is collected, stored, processed and made useful. That's what led me towards **Data Engineering**.
 
-me = Naveen()
-print(me.mission())
-```
+These days, I spend most of my time working with Python, SQL, PostgreSQL and React, experimenting with new tools and occasionally breaking my Linux setup.
 
----
+- **Currently learning** — Data pipelines, advanced SQL and distributed data systems.
+- **Currently building** — Business software, developer tools and community platforms.
+- **Community** — Production Member at Byte Bash Blitz.
+- **Outside of code** — Cooking, exploring technology and customising Linux.
+- **Open to** — Internships, freelance projects and open-source collaborations.
 
-<!-- CONNECT WITH ME -->
-<div align="center">
-<h2>🌐 Connect With Me</h2>
+<br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/naveen-m)
-&nbsp;
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nrnnaveen)
-&nbsp;
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=vercel&logoColor=white)](https://naveen-portfolio-ebon.vercel.app)
-&nbsp;
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:naveen.ai25@stellamaryscoe.edu.in)
+## Selected work
 
-</div>
-
----
-
-<!-- TECH STACKs -->
-<div align="center">
-<h2>🛠️ Tech Stack & Skills</h2>
-</div>
-
-### 💾 Databases & Query Languages
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-F80000?style=for-the-badge&logo=oracle&logoColor=white)
-
-### 🐍 Programming & Scripting
-![Python](https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-### 📐 Core Concepts
-![Data Structures](https://img.shields.io/badge/Data%20Structure%20Design-00d4ff?style=for-the-badge&logo=databricks&logoColor=white)
-![Data Analysis](https://img.shields.io/badge/Data%20Analysis-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![IoT](https://img.shields.io/badge/IoT-00979D?style=for-the-badge&logo=arduino&logoColor=white)
-![Web Designing](https://img.shields.io/badge/Web%20Designing-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-
-### 🔧 Tools & Platforms
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![MS Excel](https://img.shields.io/badge/MS%20Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![MS Word](https://img.shields.io/badge/MS%20Word-2B579A?style=for-the-badge&logo=microsoftword&logoColor=white)
-![MS PowerPoint](https://img.shields.io/badge/PowerPoint-B7472A?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white)
-
----
-
-<!-- PROJECTS -->
-<div align="center">
-<h2>🚀 Projects</h2>
-</div>
-
-<table align="center">
+<table>
 <tr>
-  <td width="50%">
+<td width="50%" valign="top">
 
-### 🛡️ Guardian AI
-> **AI-powered Student Safety & Monitoring System**
+### Billing & Inventory
 
-An intelligent solution that **predicts & reduces dropout rates** in colleges/universities with real-time alerts and protective functionalities.
+<sub>CLIENT PROJECT · BUSINESS SOFTWARE</sub>
 
-`Python` `AI/ML` `Real-time Alerts` `Predictive Analytics`
+A billing and inventory management application for small businesses, with GST calculations, printable invoices, stock management and offline synchronisation.
 
-  </td>
-  <td width="50%">
+Built for desktop, mobile and web.
 
-### 📱 SQL Mobile Playground
-> **Interactive SQL Learning on Mobile**
+`React` `FastAPI` `PostgreSQL` `Electron` `Capacitor`
 
-An interactive mobile application that allows users to **write, execute, and experiment** with SQL queries in a hands-on environment.
+<sub>Private client project</sub>
 
-`SQL` `Mobile Dev` `Database` `Interactive UI`
+</td>
+<td width="50%" valign="top">
 
-  </td>
+### SQL Mobile Playground
+
+<sub>DEVELOPER TOOL · DATABASES</sub>
+
+A mobile-friendly SQL playground for practising queries, exploring database tables and reviewing query history.
+
+Supports SQLite, MySQL and PostgreSQL.
+
+`Python` `Flask` `SQL` `JavaScript`
+
+<sub>Learn SQL from anywhere.</sub>
+
+</td>
 </tr>
+
 <tr>
-  <td width="50%">
+<td width="50%" valign="top">
 
-### 🎙️ AI Voice Model (Offline)
-> **Offline-capable Voice Recognition**
+### OGGY X
 
-A lightweight voice recognition model built to **function without internet connectivity**, enabling local AI inference.
+<sub>PERSONAL PROJECT · VOICE ASSISTANT</sub>
 
-`Python` `AI` `Speech Recognition` `Offline ML`
+A voice-controlled desktop and web assistant with wake-word detection, speech recognition, AI responses and voice-based actions.
 
-  </td>
-  <td width="50%">
+`JavaScript` `Electron` `Web Speech API` `Gemini`
 
-### 🧮 All Cutoff Calculator
-> **Tamil Nadu Entrance Score Calculator**
+[View repository ↗](https://github.com/nrnnaveen/OGGY-X)
 
-A precision utility tool designed to **calculate academic cutoff scores** across various Tamil Nadu entrance systems with ease.
+</td>
+<td width="50%" valign="top">
 
-`Python` `Web` `Data Processing`
+### NRN Uptime
 
-  </td>
+<sub>DEVELOPER TOOL · MONITORING</sub>
+
+A lightweight monitoring dashboard that periodically checks services, records response times and keeps a history of availability.
+
+`HTTP` `APIs` `JavaScript` `Monitoring`
+
+[Live application ↗](https://nrn-24-7-uptimer.vercel.app)
+
+</td>
 </tr>
+
 <tr>
-  <td width="50%">
+<td width="50%" valign="top">
 
-### 📊 Frequency Analysis App
-> **Statistical Data Analyser**
+### Sound Lab
 
-An application for performing **statistical frequency analysis** on datasets, aiding in pattern recognition and data interpretation.
+<sub>DATA PROCESSING · AUDIO</sub>
 
-`Python` `Data Analysis` `Statistics` `Visualization`
+An audio analysis tool that breaks down recordings into their frequency components, visualises the results and exports them for further analysis.
 
-  </td>
-  <td width="50%">
+`Python` `NumPy` `SciPy` `Librosa` `Streamlit`
 
-### 🤖 Gen AI
-> **Generative AI Explorer**
+</td>
+<td width="50%" valign="top">
 
-An exploratory project integrating **Generative AI capabilities** to produce intelligent, context-aware responses and content.
+### Basher Terminal
 
-`Python` `Generative AI` `NLP` `LLM`
+<sub>COMMUNITY PROJECT · CONTRIBUTOR</sub>
 
-  </td>
+Contributing to the platform behind Byte Bash Blitz, working on member management, attendance, leaderboards, database operations and interactive user experiences.
+
+`React` `Supabase` `PostgreSQL` `Tailwind CSS`
+
+</td>
 </tr>
 </table>
 
----
+<div align="right">
 
+[Explore my repositories →](https://github.com/nrnnaveen?tab=repositories)
 
-<!-- GITHUB STATS -->
-<div align="center">
-<h2>📊 GitHub Stats</h2>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=nrnnaveen&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d4ff&icon_color=00d4ff&text_color=ffffff" />
-<img width="49%" src="https://streak-stats.demolab.com?user=nrnnaveen&theme=tokyonight&hide_border=true&background=0d1117&ring=00d4ff&fire=ff6b6b&currStreakLabel=00d4ff&timezone=Asia/Kolkata&v=1" />
+</div>
 
 <br/>
 
-<img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nrnnaveen&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d4ff&text_color=ffffff" />
+## What I work with
 
-</div>
+**Languages**
 
----
+[![Languages](https://skillicons.dev/icons?i=python,js,ts,java,c,html,css&theme=dark)](https://skillicons.dev)
 
+**Databases & Data**
 
-<!-- ACTIVITY GRAPH -->
-<div align="center">
-<h2>📈 Contribution Graph</h2>
+[![Databases](https://skillicons.dev/icons?i=postgres,mysql,sqlite,supabase,mongodb&theme=dark)](https://skillicons.dev)
 
-[![Naveen's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=nrnnaveen&bg_color=0d1117&color=00d4ff&line=00d4ff&point=ffffff&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+`SQL` `Pandas` `NumPy` `Power BI` `Database Design` `Data Analysis`
 
-</div>
+**Frameworks & Development**
 
----
+[![Frameworks](https://skillicons.dev/icons?i=react,vite,tailwind,nodejs,flask,fastapi,electron,threejs&theme=dark)](https://skillicons.dev)
 
+**Tools & Infrastructure**
 
+[![Tools](https://skillicons.dev/icons?i=linux,arch,docker,git,github,bash,vscode,vercel&theme=dark)](https://skillicons.dev)
 
 <br/>
 
-<!-- SNAKE ANIMATION (optional, requires GitHub Actions setup) -->
-<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
+## My direction
+
+I'm working towards becoming a Data Engineer. My current focus is understanding the complete journey of data, from its source to the people who use it.
+
+```mermaid
+flowchart LR
+    A[Data Sources] --> B[Ingestion]
+    B --> C[Transformation]
+    C --> D[Storage]
+    D --> E[Analytics]
+
+    style A fill:#161b22,stroke:#58a6ff,color:#ffffff
+    style B fill:#161b22,stroke:#58a6ff,color:#ffffff
+    style C fill:#161b22,stroke:#58a6ff,color:#ffffff
+    style D fill:#161b22,stroke:#58a6ff,color:#ffffff
+    style E fill:#161b22,stroke:#58a6ff,color:#ffffff
+```
+
+| Area | Focus |
+|:---|:---|
+| Database Engineering | PostgreSQL, indexing, query optimisation and schema design |
+| Data Engineering | ETL, ELT, data modelling and pipeline design |
+| Data Processing | Python, Pandas and NumPy |
+| Analytics | Power BI and data visualisation |
+| Exploring next | Apache Spark, Airflow, dbt and cloud data warehouses |
+
+<br/>
+
+## Beyond personal projects
+
+### Byte Bash Blitz
+<sub>PRODUCTION MEMBER</sub>
+
+Working alongside other student developers to build and maintain software for our technical community. My contributions include database management, internal tools, attendance systems and platform development.
+
+### FloZ
+<sub>FREELANCE DEVELOPMENT</sub>
+
+A small development initiative where I work on websites, business applications, automation and interactive web experiences.
+
+[GitHub ↗](https://github.com/FloZ-Official) &nbsp; · &nbsp; [LinkedIn ↗](https://www.linkedin.com/company/flozhub/) &nbsp; · &nbsp; [Instagram ↗](https://www.instagram.com/floz.official/)
+
+<br/>
+
+## GitHub activity
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=nrnnaveen&show_icons=true&hide_border=true&bg_color=00000000&title_color=58A6FF&icon_color=58A6FF&text_color=8B949E&rank_icon=github&hide_title=true" alt="Naveen's GitHub statistics" />
+<img width="49%" src="https://streak-stats.demolab.com?user=nrnnaveen&hide_border=true&background=00000000&ring=58A6FF&fire=58A6FF&currStreakNum=8B949E&sideNums=8B949E&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E&timezone=Asia%2FKolkata" alt="GitHub contribution streak" />
+
+<br/>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=nrnnaveen&bg_color=00000000&color=8b949e&line=58a6ff&point=58a6ff&area=true&area_color=58a6ff&hide_border=true&hide_title=true&radius=8&custom_title=Contribution%20Activity" alt="GitHub contribution activity" />
 
 </div>
 
+<br/>
+
+## Let's work together
+
+If you have an interesting project, a problem that could use a little automation, or an opportunity to work with data, I'd love to hear about it.
+
+I'm available for **internships, freelance development and collaborative projects.**
+
+**[Send me an email ↗](mailto:naveen.ai25@stellamaryscoe.edu.in)** &nbsp; · &nbsp; **[View my portfolio ↗](https://naveen.floztech.in)** &nbsp; · &nbsp; **[Connect on LinkedIn ↗](https://www.linkedin.com/in/naveen-m)**
+
+<br/>
+
 ---
 
-<!-- FOOTER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:16213e,50:1a1a2e,100:0d1117&height=120&section=footer&text=Let's%20Build%20Something%20Amazing!&fontSize=24&fontColor=00d4ff&animation=twinkling&fontAlignY=65"/>
-
-<!--
 <div align="center">
-  <sub>⚡ Made by <a href="https://github.com/nrnnaveen">M. Naveen</a> | Aspiring Data Engineer from Tamil Nadu, India 🇮🇳</sub>
-</div>  -->
+
+<sub>Built on Linux, somewhere in Erode, Tamil Nadu.</sub>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=nrnnaveen&label=Profile+visits&color=30363d&style=flat-square" alt="Profile visits" />
+
+</div>
